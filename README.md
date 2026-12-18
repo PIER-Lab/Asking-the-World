@@ -25,6 +25,7 @@
 ## 🔥 News
 
 - 🎉 **[2026-12-17]** Asking the World has been accepted to ICLR 2027!
+- 🚀 **[2026-12-01]** [**PhysMind**](https://github.com/PIER-Lab/PhysMind), our earlier work on training-free physical reasoning from video, has been accepted to AAAI 2027!
 - 🎉 **[2026-10-17]** Code and reproduction instructions released.
 - 📄 **[2026-09-30]** ATW released on arXiv.
 
