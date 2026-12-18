@@ -24,6 +24,7 @@
 
 ## 🔥 News
 
+- 🎉 **[2026-12-18]** Asking the World has been accepted to ICLR 2027!
 - 🎉 **[2026-10-17]** Code and reproduction instructions released.
 - 📄 **[2026-09-30]** ATW released on arXiv.
 
